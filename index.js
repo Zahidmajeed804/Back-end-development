@@ -1,8 +1,20 @@
 const http = require("http");
 const fs = require("fs");
 const url = require("url");
+const express = require("express");
 
-const myServer = http.createServer((req, res) => {
+const app = express();
+
+app.get("/", (req, res) => {
+  res.send("Hello From Home Page");
+});
+
+app.get("/about", (req, res) => {
+  res.send("Hello From About Page");
+});
+
+/*function myHandler(req, res) {
+  
   if (req.url === "/favicon.ico") return res.end();
   const log = `${Date.now()}: ${req.url} New Req Received\n`;
   const myUrl = url.parse(req.url, true);
@@ -20,7 +32,7 @@ const myServer = http.createServer((req, res) => {
         res.end("404 Page Not Found");
     }
   });
-});
-myServer.listen(8000, () => {
+};*/
+app.listen(8000, () => {
   console.log("Server is running on port 8000");
 });
