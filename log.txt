@@ -33,7 +33,3 @@
 1787029720185: /about?myname=zahid New Req Received
 1787029720216: /favicon.ico New Req Received
 1787029738243: /about?myname=zahid New Req Received
-1787029738270: /favicon.ico New Req Received
-1787029760956: /about?myname=zahid New Req Received
-1787029760985: /favicon.ico New Req Received
-1787029861165: /about?myname=zahid New Req Received
